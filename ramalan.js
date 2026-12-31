@@ -6,6 +6,9 @@ const RAMALAN = [
   "Titik koma yang hilang akan kembali dengan sendirinya.",
   "Jawaban yang kamu cari ada di tab ke-37.",
   "Laptopmu akan update tepat sebelum presentasi.",
+  "Errornya hilang setelah kamu minta tolong teman.",
+  "Kamu akan menemukan solusi saat sedang mandi.",
+  "Komentar TODO dari bulan lalu menunggumu.",
 ];
 
 const BAHASA = ["Python", "JavaScript", "PHP", "Go", "HTML (iya, dihitung)"];
@@ -14,6 +17,7 @@ const PANTANGAN = [
   "bilang \"tinggal dikit lagi\"",
   "menamai file final_fix_2",
   "ngoding sebelum makan",
+  "menghapus node_modules saat kuota tipis",
 ];
 
 function acak(daftar) {
